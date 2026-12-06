@@ -4078,5 +4078,33 @@
     "faq":[],
     "date":"2026-11-20",
     "sourceUrl":"https://nte.perfectworld.com/cn/article/news/gamenews/20261109/264946.html"
+  },
+  {
+    "id":"nte-1-5-system-qol-guide",
+    "title":"异环1.5系统优化攻略：资源汇总、溢出存储、养成目标与地图功能",
+    "titleEn":"NTE 1.5 Quality-of-Life Guide: Resources, Overflow Storage and Training Goals",
+    "titleTw":"異環1.5系統優化攻略：資源彙總、溢出儲存、養成目標與地圖功能",
+    "seoTitleZh":"异环1.5系统优化有哪些？资源汇总、体力溢出、养成目标与地图功能",
+    "seoTitleEn":"NTE 1.5 QoL Updates: Resource Summary, Overflow Storage and Map Tools",
+    "seoTitleTw":"異環1.5系統優化有哪些？資源彙總、溢出儲存、養成目標與地圖功能",
+    "category":"gameplay",
+    "categoryZh":"玩法系统",
+    "categoryEn":"Gameplay Systems",
+    "summary":"整理官方1.5公告确认的系统优化：资源汇总、都市活力与本性像素溢出存储、角色养成目标、异能目标等级升级、地图图钉批量删除和车辆无目的漫游。",
+    "summaryEn":"A guide to the officially announced Version 1.5 quality-of-life updates: resource summary, City Vitality and City Pixel overflow storage, training goals, targeted Esper Ability levels, bulk map-pin deletion, and vehicle free roam.",
+    "summaryTw":"整理官方1.5公告確認的系統優化：資源彙總、都市活力與本性像素溢出儲存、角色養成目標、異能目標等級升級、地圖圖釘批量刪除與車輛無目的漫遊。",
+    "seoDescriptionZh":"异环1.5资源汇总、体力和本性像素溢出、角色养成目标、地图图钉和车辆漫游功能说明。",
+    "seoDescriptionEn":"NTE 1.5 resource summary, overflow storage, training goals, map pins and vehicle free-roam quality-of-life updates.",
+    "seoDescriptionTw":"異環1.5資源彙總、體力與本性像素溢出、角色養成目標、地圖圖釘與車輛漫遊功能說明。",
+    "content":"## 1. 资源汇总\n\n官方1.5公告确认新增资源汇总功能，用于查看当前版本环石、质实骰子、捏造骰子和三重钥匙的获取进度，并跳转到对应活动或玩法。Mac和iOS端的总进度展示公告称将在后续版本加入，因此不同平台不要默认视为完全一致。\n\n## 2. 都市活力与本性像素溢出\n\n公告确认都市活力溢出后保存为后备活力，上限1000点；本性像素溢出后保存为盒装相纸，上限2400点。溢出存储适合减少溢出浪费，不代表资源可以无限积累，也不代表所有消耗入口都会自动使用储备资源。具体 UI 和消耗顺序需要客户端核对。\n\n## 3. 角色养成目标\n\n新增角色养成目标设置后，可以先确定计划培养的角色、等级、技能和材料方向，再按目标整理库存。建议把“目标设置”当作规划工具，不把它当作自动完成养成；材料数量、消耗和升级结果仍以角色页面和客户端为准。\n\n## 4. 异能目标等级升级\n\n1.5新增将角色异能升级到指定目标等级的功能，适合把多个等级操作合并处理。使用前先确认目标等级、现有材料和消耗数量，避免把目标等级误设为最终等级。\n\n## 5. 地图和车辆优化\n\n公告确认新增一键删除地图图钉，以及车辆智能驾驶无目的漫游。地图清理时可以先删除不再需要的标记，再按区域筛选；车辆功能则适合自由探索和路线熟悉，不代表自动驾驶会替代活动路线规划。\n\n## 6. 其他便利性更新\n\n1.5还加入家具蓝图导入时快捷购买、初遇回响播放时机设置、部分配饰扩大可佩戴角色范围，以及道具获取途径直接跳转副本等优化。\n\n## 正式服核验边界\n\n不同平台的功能开放时间、资源汇总显示、溢出资源实际消耗、目标等级可选范围、地图图钉删除范围和自动驾驶行为，都需要以正式服客户端为准。本文整理官方已公布的功能方向，不把未测试的操作细节写成确定规则。\n\n*官方来源：1.5版本更新公告。最后编辑：2026-11-20。*",
+    "contentEn":"## 1. Resource summary\n\nThe official Version 1.5 notice adds a resource summary for Version 1.5 Annulith, Solid Dice, Fabricated Dice, and Tri-Keys, with shortcuts to the relevant activity or mode. The notice says full progress display on Mac and iOS is planned for a later version, so platform behavior should not be assumed identical.\n\n## 2. City Vitality and City Pixel overflow\n\nThe notice confirms excess City Vitality is stored as Reserve Vitality up to 1,000 points, while excess City Pixels are stored as Boxed Photo Paper up to 2,400 points. Overflow storage reduces waste; it is not unlimited capacity and does not prove every spending screen will consume reserve resources automatically. Verify the UI and spending order in the client.\n\n## 3. Character training goals\n\nTraining goals let you define a character, level, skill, and material direction before sorting your inventory. Treat this as a planning tool rather than automatic progression; material totals, costs, and upgrade results still come from the character page and client.\n\n## 4. Targeted Esper Ability levels\n\nVersion 1.5 adds the ability to level Esper Abilities to a selected target level. Before applying it, confirm the target, available materials, and cost so a target level is not mistaken for a final build.\n\n## 5. Map and vehicle updates\n\nThe notice adds one-click map-pin deletion and vehicle free roam without a destination. Use bulk cleanup before rebuilding a route; free roam is useful for exploration and route familiarity, but does not replace event-route planning.\n\n## 6. Other QoL changes\n\nVersion 1.5 also adds quick furniture purchases during blueprint import, playback timing controls for first-meeting animations, broader accessory compatibility, and direct navigation from an item's acquisition method to its relevant stage.\n\n## Live-client boundary\n\nPlatform rollout, resource-summary display, overflow spending behavior, selectable target levels, pin-deletion scope, and vehicle behavior still require client verification. This page records announced features without inventing untested operation rules.\n\n*Official source: Version 1.5 patch notice. Reviewed November 20, 2026.*",
+    "contentTw":"## 1. 資源彙總\n\n官方1.5公告確認新增資源彙總，可查看當前版本滅碑石、質實骰子、捏造骰子和三重鑰匙的取得進度，並跳轉到對應活動或玩法。公告說明Mac和iOS的總進度展示將在後續版本加入，不同平台不要預設完全一致。\n\n## 2. 都市活力與本性像素溢出\n\n都市活力溢出後保存為後備活力，上限1000點；本性像素溢出後保存為盒裝相紙，上限2400點。溢出儲存不是無限容量，儲備資源是否自動被消耗仍需客戶端核對。\n\n## 3. 養成目標與異能升級\n\n角色養成目標可先規劃角色、等級、技能與材料方向；異能目標等級功能可將異能升級到指定等級。兩者都是流程優化，不代表自動完成養成，具體消耗與可選等級以客戶端為準。\n\n## 4. 地圖、車輛與其他優化\n\n1.5新增一鍵刪除地圖圖釘、車輛無目的漫遊、藍圖導入快捷購買家具、初遇動畫播放時機設定、配飾可佩戴角色擴充，以及從道具取得途徑直接跳轉副本。\n\n不同平台的功能開放、溢出資源消耗、圖釘刪除範圍和自動駕駛行為仍需正式服核對。本文只整理官方公布的功能方向。最後復核：2026-11-20。",
+    "tags":["1.5","系统优化","资源汇总","溢出存储","养成","地图","车辆"],
+    "relatedCharacters":[],
+    "relatedLocations":[],
+    "relatedLore":[],
+    "faq":[],
+    "date":"2026-11-20",
+    "sourceUrl":"https://nte.perfectworld.com/cn/article/news/gamenews/20261109/264946.html"
   }
 ]
