@@ -206,10 +206,10 @@
 - [异环1.5棋盘与弧盘研募攻略：曳尔沐、真红返场和进度规划](/en/guides/nte-1-5-board-research-guide/) — Gacha Guide (updated 2026-11-20)
 - [异环1.5资源规划攻略：环石、骰子、活动商店与角色养成](/en/guides/nte-1-5-resource-planning-guide/) — Resources (updated 2026-11-20)
 - [异环1.5回归玩家攻略：上线后先做什么、活动与资源清单](/en/guides/nte-1-5-returning-player-guide/) — Beginner / Returning (updated 2026-11-20)
-- [异环1.5贵腐巢母攻略入口：解锁条件、准备清单与掉落核验](/en/guides/nte-1-5-anomaly-pilgrimage-guide/) — Boss Guide (updated 2026-11-20)
+- [异环1.5贵腐巢母攻略入口：解锁条件、准备清单与掉落核验](/en/guides/nte-1-5-anomaly-pilgrimage-guide/) — Boss Guide (updated 2026-12-06)
 - [异环1.5系统优化攻略：资源汇总、溢出存储、养成目标与地图功能](/en/guides/nte-1-5-system-qol-guide/) — Gameplay Systems (updated 2026-11-20)
 
-## FAQ (319)
+## FAQ (320)
 - How much does NTE cost on PS5? What's the download size? How does it perform?
 - What changed in NTE Version 1.5 after Version 1.4 Phase 2 ended?
 - Is Linko worth pulling in NTE 1.3 and how should you plan pity?
@@ -529,5 +529,6 @@
 - How do you unlock Amber Broodmother in NTE 1.5?
 - How does one-click map-pin deletion work in NTE 1.5?
 - What is vehicle free roam in NTE 1.5?
+- What are the Version 1.5 Elyms and Shinku banner rates, pity, and carry-over rules?
 
 ## Active Redeem Codes (0)

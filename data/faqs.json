@@ -8722,5 +8722,29 @@
     "seoDescriptionZh":"异环1.5车辆无目的漫游功能、适用场景和正式服操作入口核验说明。",
     "seoDescriptionEn":"NTE 1.5 vehicle free roam, use cases, and live-client operation notes.",
     "seoDescriptionTw":"異環1.5車輛無目的漫遊功能、適用場景與正式服操作入口說明。"
+  },
+  {
+    "id":"nte-1-5-banner-third-party-correlation",
+    "question":"异环1.5曳尔沐和真红卡池的保底、概率和继承规则是什么？",
+    "questionEn":"What are the Version 1.5 Elyms and Shinku banner rates, pity, and carry-over rules?",
+    "questionTw":"異環1.5曳爾沐和真紅卡池的保底、機率與繼承規則是什麼？",
+    "answer":"第三方资料GachaFans和多篇1.5攻略交叉记录：限定角色棋盘的S级基础概率约为0.99%，第70抽后进入高概率阶段，90抽必得S级角色；限定角色棋盘共享S级计数、Points Gift和Board Modification进度，Skin Perks则按棋盘独立记录。GachaFans明确将软保底增长标为社区估算，不能替代目标区服客户端规则页。",
+    "answerEn":"GachaFans and multiple Version 1.5 guides cross-report a roughly 0.99% base S-Class rate on limited character boards, a higher-rate phase after pull 70, and an S-Class guarantee by pull 90. Limited character boards share the S-Class counter, Points Gift, and Board Modification progress, while Skin Perks are tracked per named board. GachaFans labels the soft-pity curve as a community estimate, so the target server's in-client rules remain authoritative.",
+    "answerTw":"第三方資料GachaFans與多篇1.5攻略交叉記錄：限定角色棋盤S級基礎機率約為0.99%，第70抽後進入高機率階段，90抽必得S級角色；限定角色棋盤共享S級計數、Points Gift與Board Modification進度，Skin Perks則按棋盤獨立記錄。GachaFans明確將軟保底增長標為社群估算，不能取代目標區服客戶端規則頁。",
+    "category":"gacha",
+    "categoryZh":"抽卡",
+    "categoryEn":"Gacha",
+    "categoryTw":"抽卡",
+    "tags":["1.5","曳尔沐","真红","概率","保底","第三方交叉验证"],
+    "relatedCharacters":["elyms","shinku"],
+    "relatedMaterials":[],
+    "seoTitleZh":"异环1.5曳尔沐真红卡池概率与保底：第三方交叉资料",
+    "seoTitleEn":"NTE 1.5 Elyms and Shinku Banner Rates, Pity and Carry-Over",
+    "seoTitleTw":"異環1.5曳爾沐真紅卡池機率與保底：第三方交叉資料",
+    "seoDescriptionZh":"汇总第三方交叉记录的异环1.5角色卡池概率、90抽保底和限定棋盘继承规则，并标明客户端核验边界。",
+    "seoDescriptionEn":"Third-party-correlated NTE 1.5 character-board rates, 90-pull guarantee, carry-over rules, and live-client boundaries.",
+    "seoDescriptionTw":"整理異環1.5角色卡池機率、90抽保底、棋盤繼承規則與客戶端核驗邊界。",
+    "sourceUrls":["https://gachafans.com/nte/banners/elyms-1-5-1","https://gachafans.com/nte/banners/shinku-1-5-1","https://www.enjoygm.com/blog/neverness-to-everness/nte-v1-5-banner-pull-guide"],
+    "dataConfidence":"third-party-correlated"
   }
 ]
