@@ -1,7 +1,7 @@
 # nteguide.com — Full Content Index
 
 > Machine-readable content index for AI crawlers.
-> Generated: 2026-11-20
+> Generated: 2026-12-06
 
 ## Characters (46)
 - [娜娜莉 / Nanally](/en/characters/nanally/) — S-rank anima Attack
@@ -96,7 +96,7 @@
 - [我们。 / Us.](/en/weapons/us/) — B-rank plasma ATK 380
 - [静候彩铃 / Echoes on Hold](/en/weapons/echoes-on-hold/) — S-rank solid ATK 570
 
-## Guides (106)
+## Guides (108)
 - [异环1.3链子抽卡规划：资源盘点、保底边界与队伍适配](/en/guides/nte-1-3-linko-pull-planning/) — Character Guide (updated 2026-09-29)
 - [异环1.3 Fogden与Duskmoor收尾路线：活动、传送点与收集优先级](/en/guides/nte-1-3-fogden-duskmoor-cleanup-route/) — Exploration (updated 2026-09-29)
 - [异环下载与安装指南 - 官网入口、PC启动器、手机、PS5、Steam和云异环](/en/guides/download-install-guide/) — Beginner (updated 2026-04-29)
@@ -203,8 +203,10 @@
 - [异环1.3 Fogden与Duskmoor探索攻略：新区域、活动与收集路线](/en/guides/nte-1-3-fogden-duskmoor-exploration-guide/) — Exploration (updated 2026-09-13)
 - [异环1.5曳尔沐攻略：信号强度循环、技能优先级、材料与配队](/en/guides/nte-1-5-elyms-build-guide/) — Character Guide (updated 2026-11-20)
 - [异环1.5活动日历与奖励攻略：棋盘、活动、盲盒和资源优先级](/en/guides/nte-1-5-events-rewards-guide/) — Events (updated 2026-11-20)
+- [异环1.5棋盘与弧盘研募攻略：曳尔沐、真红返场和进度规划](/en/guides/nte-1-5-board-research-guide/) — Gacha Guide (updated 2026-11-20)
+- [异环1.5资源规划攻略：环石、骰子、活动商店与角色养成](/en/guides/nte-1-5-resource-planning-guide/) — Resources (updated 2026-11-20)
 
-## FAQ (314)
+## FAQ (316)
 - How much does NTE cost on PS5? What's the download size? How does it perform?
 - What changed in NTE Version 1.5 after Version 1.4 Phase 2 ended?
 - Is Linko worth pulling in NTE 1.3 and how should you plan pity?
@@ -519,5 +521,7 @@
 - What materials does Elyms need in NTE 1.5?
 - What happens when City Vitality and City Pixels overflow in NTE 1.5?
 - What does the Version 1.5 resource summary show in NTE?
+- Do the Version 1.5 limited boards share Perks progress in NTE?
+- What do character training goals and targeted Esper Ability levels do in NTE 1.5?
 
 ## Active Redeem Codes (0)
