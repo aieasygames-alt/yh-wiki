@@ -8656,5 +8656,27 @@
     "seoDescriptionZh":"异环1.5角色养成目标、异能目标等级批量升级功能和正式服入口核验说明。",
     "seoDescriptionEn":"NTE 1.5 character training goals, targeted Esper Ability levels, and live-client UI verification notes.",
     "seoDescriptionTw":"異環1.5角色養成目標、異能目標等級批量升級與客戶端入口說明。"
+  },
+  {
+    "id":"nte-1-5-amber-broodmother-unlock",
+    "question":"异环1.5贵腐巢母怎么解锁？",
+    "questionEn":"How do you unlock Amber Broodmother in NTE 1.5?",
+    "questionTw":"異環1.5貴腐巢母怎麼解鎖？",
+    "answer":"官方1.5公告确认，新的异象巡礼「贵腐巢母」在版本更新后开放，完成正篇剧情「雾巢游戏」后解锁。Boss机制、弱点、完整掉落、周次数和体力收益仍需以正式服客户端为准。",
+    "answerEn":"The official Version 1.5 notice says the Amber Broodmother Anomaly Pilgrimage opens after the update and unlocks after completing the Fogden Game main-story episode. Verify boss mechanics, weaknesses, complete drops, weekly limits, and stamina value in the live client.",
+    "answerTw":"官方1.5公告確認新的異象巡禮「貴腐巢母」在版本更新後開放，完成正篇劇情「霧巢遊戲」後解鎖。Boss機制、弱點、完整掉落、週次數和體力收益仍需以正式服客戶端為準。",
+    "category":"bosses",
+    "categoryZh":"Boss",
+    "categoryEn":"Bosses",
+    "categoryTw":"Boss",
+    "tags":["1.5","贵腐巢母","异象巡礼","主线","官方公告"],
+    "relatedCharacters":["elyms"],
+    "relatedMaterials":[],
+    "seoTitleZh":"异环贵腐巢母怎么解锁？1.5异象巡礼入口条件",
+    "seoTitleEn":"NTE Amber Broodmother Unlock Requirement and Live-Client Notes",
+    "seoTitleTw":"異環貴腐巢母怎麼解鎖？1.5異象巡禮入口條件",
+    "seoDescriptionZh":"异环1.5贵腐巢母异象巡礼解锁条件，以及机制、掉落和收益的正式服核验说明。",
+    "seoDescriptionEn":"NTE 1.5 Amber Broodmother unlock requirement and notes on live-client mechanics, drops and rewards.",
+    "seoDescriptionTw":"異環1.5貴腐巢母異象巡禮解鎖條件，以及機制、掉落和收益的正式服核驗說明。"
   }
 ]
